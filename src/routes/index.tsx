@@ -12,11 +12,12 @@ import { usePagePolish } from "@/components/site/useEffects";
 
 export const Route = createFileRoute("/")({
   head: () => ({
+    links: [{ rel: "canonical", href: "https://www.auredux.com/" }],
     meta: [
-      { title: "Auredux — Intelligence Beyond Operations" },
-      { name: "description", content: "We engineer intelligent systems that automate operations, accelerate growth and transform the way businesses work." },
-      { property: "og:title", content: "Auredux — Intelligence Beyond Operations" },
-      { property: "og:description", content: "We engineer intelligent systems that automate operations, accelerate growth and transform the way businesses work." },
+      { title: "AI Business Automation Services | Auredux" },
+      { name: "description", content: "Automate workflows, follow up with leads, and manage customer enquiries with AI solutions from Auredux." },
+      { property: "og:title", content: "AI Business Automation Services | Auredux" },
+      { property: "og:description", content: "Automate workflows, follow up with leads, and manage customer enquiries with AI solutions from Auredux." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
