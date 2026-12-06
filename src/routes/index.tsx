@@ -29,7 +29,7 @@ function Index() {
   usePagePolish();
   return (
     <div className="min-h-screen">
-      <Header />
+      <script type="application/ld+json">{JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: "Auredux", url: "https://www.auredux.com/" })}</script><Header />
       <main>
         <Hero />
         <Stats />
