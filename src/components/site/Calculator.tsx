@@ -29,7 +29,7 @@ export function Calculator() {
                 <span className="text-foreground/75">{f.l}</span>
                 <span className="font-mono font-medium text-primary">{f.fmt ? f.fmt(v[f.k]) : v[f.k]}</span>
               </div>
-              <Slider min={f.min} max={f.max} step={f.step} value={[v[f.k]]} onValueChange={([n]) => setV({ ...v, [f.k]: n })} />
+              <Slider aria-label={f.l} min={f.min} max={f.max} step={f.step} value={[v[f.k]]} onValueChange={([n]) => setV({ ...v, [f.k]: n })} />
             </div>
           ))}
         </div>
