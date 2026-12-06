@@ -32,7 +32,7 @@ function WorkflowAutomation() {
       <p className="mt-2">Integration depends on the systems, interfaces and access available. Share your setup during the audit so the team can assess the options.</p>
       <h3 className="mt-6 text-xl font-semibold">How do we choose a first workflow?</h3>
       <p className="mt-2">Start by listing repetitive tasks, their frequency and where handoffs slow down. The audit can help identify a suitable process to assess first.</p>
-      <h2 className="mt-12 text-2xl font-semibold">Explore related services</h2>
+      <p className="mt-8">Read our guide on <a className="underline" href="/how-to-choose-workflow-automation">how to choose a workflow to automate</a>.</p><h2 className="mt-12 text-2xl font-semibold">Explore related services</h2>
       <p className="mt-4">See how an <a className="underline" href="/ai-receptionist">AI receptionist</a> can support customer enquiries and follow-ups.</p>
     </main>
   );
