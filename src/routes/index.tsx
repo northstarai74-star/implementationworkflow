@@ -36,6 +36,10 @@ function Index() {
         <Dashboard />
         <Problems />
         <Solutions />
+        <nav aria-label="Explore services" className="mx-auto flex max-w-6xl flex-wrap gap-6 px-6 pb-10">
+          <a className="underline" href="/ai-receptionist">Explore AI receptionist services</a>
+          <a className="underline" href="/ai-workflow-automation">Explore AI workflow automation</a>
+        </nav>
         <Process />
         <WorkflowDemo />
         <Calculator />
