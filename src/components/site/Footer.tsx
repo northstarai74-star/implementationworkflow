@@ -51,7 +51,7 @@ export function Footer() {
           ))}
         </nav>
       </div>
-      <div className="label-mono mt-12 flex flex-col justify-between gap-2 text-foreground/35 sm:flex-row">
+      <div className="label-mono mt-12 flex flex-col justify-between gap-2 text-foreground/70 sm:flex-row">
         <span>© {new Date().getFullYear()} {BRAND}</span>
         <span>{PILLARS.join(" · ")}</span>
       </div>
