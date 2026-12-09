@@ -50,12 +50,12 @@ export function Problems() {
 }
 
 const solutions = [
-  { i: PhoneCall, t: "AI Receptionist", f: ["24/7 call answering", "Appointment booking", "Customer enquiries", "Call routing"], d: "A voice agent that answers every call, books appointments into your calendar and routes urgent calls to the right person.", tools: "Vapi, Google Calendar, Twilio" },
+  { i: PhoneCall, t: "AI Receptionist", href: "/ai-receptionist", f: ["24/7 call answering", "Appointment booking", "Customer enquiries", "Call routing"], d: "A voice agent that answers every call, books appointments into your calendar and routes urgent calls to the right person.", tools: "Vapi, Google Calendar, Twilio" },
   { i: Magnet, t: "AI Lead Generation", f: ["Website lead capture", "Lead qualification", "Automated follow-ups", "CRM integration"], d: "Capture leads from every channel, score them with AI and follow up in minutes — not days.", tools: "n8n, Airtable, HubSpot, OpenAI" },
   { i: HeartHandshake, t: "AI Customer Management", f: ["WhatsApp automation", "Customer support", "Appointment reminders", "Customer segmentation"], d: "Keep every customer informed and looked after on the channels they already use.", tools: "WhatsApp Cloud API, Gemini, Supabase" },
   { i: Megaphone, t: "AI Marketing Automation", f: ["Email marketing", "Campaign automation", "Customer nurturing", "Marketing reports"], d: "Personalised campaigns that write, send and report on themselves.", tools: "Brevo, Make, OpenAI" },
   { i: BarChart3, t: "AI Business Analytics", f: ["Revenue tracking", "Expense monitoring", "Profit & loss analysis", "Performance reporting"], d: "A live view of revenue, expenses and profit, with AI-written weekly summaries.", tools: "Google Sheets, Stripe, Supabase" },
-  { i: Workflow, t: "AI Workflow Automation", f: ["Connect business apps", "Automate repetitive tasks", "Data synchronisation", "Automated notifications"], d: "Connect the tools you already use so data flows without copy-paste.", tools: "n8n, Make, Webhooks, REST APIs" },
+  { i: Workflow, t: "AI Workflow Automation", href: "/ai-workflow-automation", f: ["Connect business apps", "Automate repetitive tasks", "Data synchronisation", "Automated notifications"], d: "Connect the tools you already use so data flows without copy-paste.", tools: "n8n, Make, Webhooks, REST APIs" },
 ];
 
 export function Solutions() {
@@ -85,6 +85,7 @@ export function Solutions() {
               </DialogHeader>
               <ul className="space-y-2">{open.f.map((f) => <li key={f} className="flex gap-2 text-sm"><Check className="h-4 w-4 text-primary" />{f}</li>)}</ul>
               <p className="text-sm text-muted-foreground">Typical tools: {open.tools}</p>
+{open.href && <a href={open.href} onClick={() => setOpen(null)} className="text-sm underline">Read more about {open.t}</a>}
               <a href={AUDIT_URL} target="_blank" rel="noopener noreferrer" onClick={() => setOpen(null)} className="btn-primary">Get a free AI audit</a>
             </>
           )}
