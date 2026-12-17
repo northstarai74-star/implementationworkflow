@@ -7,12 +7,17 @@ export const PILLARS = ["Automate", "Integrate", "Accelerate"];
 // Where every "Get your free AI audit" button goes.
 export const AUDIT_URL = "https://www.northstarai.online/";
 
+// The booking calendar shown on /book. Bookings are sent to Airtable by a Cal.com webhook.
+export const BOOKING_URL = "https://cal.com/north-star-ai-wo7gvs/warm-connect";
+export const BOOKING_EMBED_URL = BOOKING_URL + "?embed=true&theme=dark&layout=month_view";
+
 export const NAV = [
   { label: "Solutions", href: "#solutions" },
   { label: "Industries", href: "#industries" },
   { label: "Workflows", href: "#workflows" },
   { label: "Calculator", href: "#calculator" },
   { label: "FAQ", href: "#faq" },
+  { label: "Book a call", href: "/book" },
 ];
 
 export type CalcInput = {
@@ -62,4 +67,5 @@ export const PAGES = [
   { path: "/ai-workflow-automation", label: "AI workflow automation" },
   { path: "/ai-receptionist", label: "AI receptionist" },
   { path: "/how-to-choose-workflow-automation", label: "How to choose a workflow to automate" },
+  { path: "/book", label: "Book a call" },
 ] as const;

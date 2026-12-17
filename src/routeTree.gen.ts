@@ -10,33 +10,90 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AiReceptionistRouteImport } from './routes/ai-receptionist'
+import { Route as AiWorkflowAutomationRouteImport } from './routes/ai-workflow-automation'
+import { Route as BookRouteImport } from './routes/book'
+import { Route as HowToChooseWorkflowAutomationRouteImport } from './routes/how-to-choose-workflow-automation'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AiReceptionistRoute = AiReceptionistRouteImport.update({
+  id: '/ai-receptionist',
+  path: '/ai-receptionist',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AiWorkflowAutomationRoute = AiWorkflowAutomationRouteImport.update({
+  id: '/ai-workflow-automation',
+  path: '/ai-workflow-automation',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BookRoute = BookRouteImport.update({
+  id: '/book',
+  path: '/book',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HowToChooseWorkflowAutomationRoute =
+  HowToChooseWorkflowAutomationRouteImport.update({
+    id: '/how-to-choose-workflow-automation',
+    path: '/how-to-choose-workflow-automation',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/ai-receptionist': typeof AiReceptionistRoute
+  '/ai-workflow-automation': typeof AiWorkflowAutomationRoute
+  '/book': typeof BookRoute
+  '/how-to-choose-workflow-automation': typeof HowToChooseWorkflowAutomationRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/ai-receptionist': typeof AiReceptionistRoute
+  '/ai-workflow-automation': typeof AiWorkflowAutomationRoute
+  '/book': typeof BookRoute
+  '/how-to-choose-workflow-automation': typeof HowToChooseWorkflowAutomationRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/ai-receptionist': typeof AiReceptionistRoute
+  '/ai-workflow-automation': typeof AiWorkflowAutomationRoute
+  '/book': typeof BookRoute
+  '/how-to-choose-workflow-automation': typeof HowToChooseWorkflowAutomationRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/ai-receptionist'
+    | '/ai-workflow-automation'
+    | '/book'
+    | '/how-to-choose-workflow-automation'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/ai-receptionist'
+    | '/ai-workflow-automation'
+    | '/book'
+    | '/how-to-choose-workflow-automation'
+  id:
+    | '__root__'
+    | '/'
+    | '/ai-receptionist'
+    | '/ai-workflow-automation'
+    | '/book'
+    | '/how-to-choose-workflow-automation'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AiReceptionistRoute: typeof AiReceptionistRoute
+  AiWorkflowAutomationRoute: typeof AiWorkflowAutomationRoute
+  BookRoute: typeof BookRoute
+  HowToChooseWorkflowAutomationRoute: typeof HowToChooseWorkflowAutomationRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +105,43 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ai-receptionist': {
+      id: '/ai-receptionist'
+      path: '/ai-receptionist'
+      fullPath: '/ai-receptionist'
+      preLoaderRoute: typeof AiReceptionistRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ai-workflow-automation': {
+      id: '/ai-workflow-automation'
+      path: '/ai-workflow-automation'
+      fullPath: '/ai-workflow-automation'
+      preLoaderRoute: typeof AiWorkflowAutomationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/book': {
+      id: '/book'
+      path: '/book'
+      fullPath: '/book'
+      preLoaderRoute: typeof BookRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/how-to-choose-workflow-automation': {
+      id: '/how-to-choose-workflow-automation'
+      path: '/how-to-choose-workflow-automation'
+      fullPath: '/how-to-choose-workflow-automation'
+      preLoaderRoute: typeof HowToChooseWorkflowAutomationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AiReceptionistRoute: AiReceptionistRoute,
+  AiWorkflowAutomationRoute: AiWorkflowAutomationRoute,
+  BookRoute: BookRoute,
+  HowToChooseWorkflowAutomationRoute: HowToChooseWorkflowAutomationRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
