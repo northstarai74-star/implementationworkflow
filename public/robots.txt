@@ -12,5 +12,6 @@ Allow: /
 
 User-agent: *
 Allow: /
+Disallow: /leads
 
 Sitemap: https://www.auredux.com/sitemap.xml

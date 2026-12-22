@@ -11,6 +11,9 @@ export const AUDIT_URL = "https://www.northstarai.online/";
 export const BOOKING_URL = "https://cal.com/north-star-ai-wo7gvs/warm-connect";
 export const BOOKING_EMBED_URL = BOOKING_URL + "?embed=true&theme=dark&layout=month_view";
 
+// Private leads page (/leads) reads this password-protected API on the dashboard.
+export const LEADS_API_URL = "https://northstar-dashboard-neon.vercel.app/api/leads";
+
 export const NAV = [
   { label: "Solutions", href: "#solutions" },
   { label: "Industries", href: "#industries" },
